@@ -3,3 +3,19 @@ __pycache__/
 *.pyc
 .env
 flight_prices.csv
+
+# Stray leftover from the old FlightOffer prototype (models.py calls it dead
+# code) - not the app's real output.
+flight_offers.csv
+
+# Empty stub with no matching package.json - accidental artifact.
+/package-lock.json
+
+# Runtime state: fcntl lock files (recreated fresh on every run) and the
+# scraped historical CSVs / batch-linkage file / tracked-trips list. These
+# grow and change on every collection run - local data, not source.
+data/.collection.lock.*
+data/.scraper.lock.*
+data/.foreground.lock
+data/*.csv
+data/tracked_trips.json

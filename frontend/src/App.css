@@ -1,0 +1,515 @@
+.app {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 32px 24px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #1a1a1a;
+}
+
+h1 {
+  margin-bottom: 4px;
+}
+
+h2 {
+  margin-top: 0;
+  color: #444;
+}
+
+.trips-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.add-trip-button {
+  background: none;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-size: 0.9em;
+  color: #0066cc;
+}
+
+.add-trip-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 360px;
+  padding: 16px;
+  background: #f7f7f7;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.add-trip-form label {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.85em;
+  color: #444;
+  gap: 4px;
+}
+
+.add-trip-form input {
+  padding: 6px 8px;
+  font-size: 1em;
+}
+
+.add-trip-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.trip-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.trip-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.trip-card-name {
+  font-weight: 600;
+  font-size: 1.1em;
+}
+
+.trip-card-route {
+  font-size: 1em;
+}
+
+.trip-card-dates {
+  color: #666;
+  margin-right: auto;
+}
+
+.trip-card-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.remove-trip-button {
+  background: none;
+  border: 1px solid #f5c6cb;
+  border-radius: 6px;
+  padding: 4px 10px;
+  cursor: pointer;
+  font-size: 0.85em;
+  color: #b71c1c;
+}
+
+.trip-card-confirm p {
+  margin: 4px 0;
+}
+
+.selection-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.collect-button {
+  margin-left: auto;
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: 1px solid #1a73e8;
+  background: #1a73e8;
+  color: white;
+  cursor: pointer;
+}
+
+.collect-button:disabled {
+  background: #ccc;
+  border-color: #ccc;
+  cursor: not-allowed;
+}
+
+.trip-card-checkbox {
+  margin-right: 4px;
+}
+
+.collection-status-trip {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-bottom: 12px;
+}
+
+.collection-status-trip-header {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.collection-status-sources {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.source-status-pending { color: #888; }
+.source-status-running { color: #1a73e8; font-weight: 600; }
+.source-status-success { color: #1a7a3e; }
+.source-status-empty { color: #b8860b; }
+.source-status-failed { color: #c62828; }
+
+.collection-done-button {
+  margin-top: 8px;
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: 1px solid #1a73e8;
+  background: none;
+  color: #1a73e8;
+  cursor: pointer;
+}
+
+.back-link {
+  background: none;
+  border: none;
+  color: #0066cc;
+  cursor: pointer;
+  padding: 0;
+  margin-bottom: 16px;
+  font-size: 0.95em;
+}
+
+.trip-dates {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.filter-controls {
+  display: flex;
+  align-items: flex-end;
+  gap: 20px;
+  padding: 16px;
+  background: #f7f7f7;
+  border-radius: 8px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.filter-controls label {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.85em;
+  color: #444;
+  gap: 4px;
+}
+
+.filter-controls input,
+.filter-controls select {
+  padding: 6px 8px;
+  font-size: 1em;
+}
+
+.filter-controls button {
+  height: fit-content;
+  padding: 8px 16px;
+}
+
+.error-box {
+  background: #fdecea;
+  color: #b71c1c;
+  border: 1px solid #f5c6cb;
+  padding: 12px 16px;
+  border-radius: 6px;
+}
+
+.results-summary {
+  margin-bottom: 16px;
+}
+
+.batch-id {
+  color: #999;
+  font-size: 0.8em;
+}
+
+.flight-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.flight-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px 20px;
+}
+
+.flight-card-airline {
+  font-weight: 600;
+  font-size: 1.1em;
+}
+
+.flight-card-times {
+  font-size: 1em;
+  margin-top: 4px;
+}
+
+.flight-card-meta {
+  color: #666;
+  margin-top: 2px;
+  margin-bottom: 12px;
+}
+
+.flight-card-offers {
+  border-top: 1px solid #eee;
+  padding-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.offer-row {
+  display: flex;
+  justify-content: space-between;
+  max-width: 260px;
+  padding: 1px 6px;
+  border-radius: 4px;
+}
+
+.offer-row--cheapest {
+  background: #e6f5ea;
+}
+
+.offer-row--cheapest .offer-price {
+  color: #1a8a3d;
+}
+
+.offer-source {
+  color: #444;
+}
+
+.offer-price {
+  font-weight: 600;
+}
+
+.view-history-link {
+  margin-top: 12px;
+  background: none;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-size: 0.9em;
+  color: #0066cc;
+}
+
+.flight-details-meta {
+  color: #444;
+  margin-bottom: 24px;
+  line-height: 1.6;
+}
+
+.price-history-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding: 16px;
+  background: #f7f7f7;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.summary-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.summary-label {
+  font-size: 0.8em;
+  color: #666;
+}
+
+.summary-value {
+  font-size: 1.2em;
+  font-weight: 600;
+}
+
+.summary-source {
+  font-size: 0.7em;
+  font-weight: 400;
+  color: #666;
+}
+
+.summary-note {
+  flex-basis: 100%;
+  font-size: 0.85em;
+  color: #444;
+}
+
+.price-history-chart {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 24px;
+}
+
+.price-history-chart-scroll {
+  overflow-x: auto;
+}
+
+.chart-tooltip {
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-size: 0.85em;
+}
+
+.history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.history-list-source-name {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.history-list-row {
+  display: flex;
+  justify-content: space-between;
+  max-width: 260px;
+  padding: 2px 0;
+  color: #333;
+}
+
+.history-list-empty {
+  color: #999;
+  font-size: 0.9em;
+}
+
+.flight-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.flight-card-header h1 {
+  margin: 0;
+}
+
+.watch-button {
+  background: none;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 4px 10px;
+  cursor: pointer;
+  font-size: 0.85em;
+  color: #666;
+  white-space: nowrap;
+}
+
+.watch-button.watching {
+  border-color: #e8a71a;
+  color: #b8860b;
+  background: #fff8e6;
+}
+
+.history-mode-row {
+  margin-bottom: 16px;
+}
+
+.history-mode-row label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9em;
+  color: #444;
+}
+
+.history-mode-row select {
+  padding: 6px 8px;
+  font-size: 1em;
+}
+
+.view-mode-tabs {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 16px;
+}
+
+.view-mode-tabs button {
+  background: none;
+  border: 1px solid #ddd;
+  border-bottom: none;
+  border-radius: 6px 6px 0 0;
+  padding: 8px 16px;
+  cursor: pointer;
+  color: #666;
+}
+
+.view-mode-tabs button.active {
+  background: #f7f7f7;
+  color: #1a1a1a;
+  font-weight: 600;
+  border-color: #ccc;
+}
+
+.batch-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 24px;
+}
+
+.batch-row-header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #fafafa;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px 16px;
+  cursor: pointer;
+  font-size: 0.95em;
+  text-align: left;
+}
+
+.batch-row-header.selected {
+  background: #eaf2fe;
+  border-color: #1a73e8;
+  font-weight: 600;
+}
+
+.batch-row-price {
+  margin-left: auto;
+  font-weight: 600;
+}
+
+.viewing-indicator {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  font-size: 0.9em;
+  color: #444;
+}
+
+.jump-to-latest {
+  background: none;
+  border: 1px solid #1a73e8;
+  border-radius: 6px;
+  padding: 3px 10px;
+  cursor: pointer;
+  font-size: 0.85em;
+  color: #1a73e8;
+}
